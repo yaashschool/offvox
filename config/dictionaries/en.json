@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "language": "en",
+  "replacements": {
+    "off vox": "OffVox",
+    "tiny asr": "TinyASR",
+    "yaash school": "YAASH",
+    "period": ".",
+    "comma": ",",
+    "question mark": "?",
+    "exclamation mark": "!"
+  }
+}

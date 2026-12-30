@@ -1,0 +1,105 @@
+<resources>
+    <string name="app_name">OffVox</string>
+    <string name="ime_name">OffVox Voice Keyboard</string>
+    <string name="subtype_en">English (Offline Voice)</string>
+    <string name="subtype_hi">हिन्दी (Offline Voice)</string>
+    <string name="subtype_ta">தமிழ் (Offline Voice)</string>
+
+    <string name="title_languages">Language Packs</string>
+    <string name="title_settings">Accessibility &amp; Settings</string>
+
+    <!-- IME Voice Pad -->
+    <string name="mic_tap_to_speak">🎤  TAP TO SPEAK</string>
+    <string name="mic_listening_stop">⏹  LISTENING… TAP TO STOP</string>
+    <string name="mic_processing">⏳  FINALIZING…</string>
+    <string name="mic_grant_permission">GRANT MIC PERMISSION</string>
+    <string name="mic_setup_models">SETUP LANGUAGE PACK</string>
+
+    <string name="key_undo">Undo</string>
+    <string name="key_delete">Delete</string>
+    <string name="key_newline">Newline</string>
+    <string name="key_send">Send</string>
+    <string name="key_search">Search</string>
+    <string name="key_go">Go</string>
+    <string name="key_done">Done</string>
+    <string name="key_next">Next</string>
+    <string name="key_qwerty">QWERTY</string>
+
+    <string name="cd_mic_start">Start offline voice dictation</string>
+    <string name="cd_mic_stop">Listening. Tap to stop and finalize text</string>
+    <string name="cd_undo">Undo last action</string>
+    <string name="cd_delete">Delete last word or selection</string>
+    <string name="cd_newline">Insert new line</string>
+    <string name="cd_qwerty">Switch to another keyboard</string>
+    <string name="cd_switch_language">Switch language. Current: %1$s</string>
+
+    <string name="status_ready_offline">Offline • %1$s</string>
+    <string name="status_loading_model">Loading offline model…</string>
+    <string name="status_listening">Listening (%1$s) — offline</string>
+    <string name="status_processing">Finalizing transcript…</string>
+    <string name="status_undone">Undone</string>
+    <string name="status_restored">Restored</string>
+    <string name="status_nothing_to_undo">Nothing to undo</string>
+    <string name="status_language_switched">Switched to %1$s</string>
+    <string name="status_mic_permission_needed">Microphone permission needed — tap the big button</string>
+    <string name="status_no_model">No language pack installed — tap the big button</string>
+    <string name="status_error">Error: %1$s</string>
+
+    <!-- Main Activity -->
+    <string name="app_tagline">100% offline, open-source voice typing keyboard for Android — powered by TinyASR.</string>
+    <string name="summary_setup_needed">Complete the 3 steps below to start dictating offline.</string>
+    <string name="summary_ready">Ready for offline dictation in %1$s!</string>
+    <string name="step_mic_pending">1. Microphone permission: Not granted yet</string>
+    <string name="step_mic_done">1. Microphone permission: Granted ✓</string>
+    <string name="step_model_pending">2. Language pack: None installed yet</string>
+    <string name="step_model_done">2. Language pack: Installed (%1$s) ✓</string>
+    <string name="step_enable_pending">3. Keyboard enabled: OffVox is disabled</string>
+    <string name="step_enable_done">3. Keyboard enabled: Ready ✓</string>
+    <string name="custom_pack_label">Local pack</string>
+    <string name="btn_grant_mic">Allow Microphone</string>
+    <string name="btn_manage_languages">Download / Import Languages</string>
+    <string name="btn_enable_keyboard">Enable OffVox Keyboard</string>
+    <string name="btn_choose_keyboard">Switch to OffVox</string>
+    <string name="btn_settings">Accessibility &amp; Settings</string>
+    <string name="test_box_label">Try Voice Typing Here</string>
+    <string name="test_box_hint">Tap here and switch to OffVox…</string>
+    <string name="privacy_note">Privacy: Audio is processed strictly on-device CPU and never stored or uploaded. Internet is only used when you download a language pack.</string>
+
+    <!-- Languages Activity -->
+    <string name="lang_header">TinyASR Language Packs (~31–38 MiB each)</string>
+    <string name="lang_import_btn">Import Local Pack (.tzf / .gz / .onnx)</string>
+    <string name="lang_storage_summary">Storage used: %1$.1f MiB • VAD: %2$s • Paragraphs: %3$s</string>
+    <string name="lang_importing">Importing local file…</string>
+    <string name="lang_import_success">Imported %1$s successfully</string>
+    <string name="lang_downloading_vad">Downloading Silero VAD (required)… %1$d%%</string>
+    <string name="lang_downloading">Downloading %1$s… %2$d%%</string>
+    <string name="lang_verifying">Verifying SHA-256 for %1$s…</string>
+    <string name="lang_extracting">Extracting %1$s…</string>
+    <string name="lang_installed">%1$s is ready for offline dictation!</string>
+    <string name="lang_selected">Active pack set to %1$s</string>
+    <string name="lang_error">Error: %1$s</string>
+    <string name="para_pack_title">Paragraph Breaks (tinypar — Optional)</string>
+    <string name="para_pack_meta">%.2f MiB • Automatically inserts line &amp; paragraph breaks on long dictation</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="download">Download</string>
+    <string name="installed">Installed</string>
+    <string name="use_pack">Use</string>
+    <string name="active">Active</string>
+    <string name="delete">Delete</string>
+
+    <!-- Settings Activity -->
+    <string name="settings_light_contrast">High-contrast light keyboard theme</string>
+    <string name="settings_haptics">Haptic vibration feedback</string>
+    <string name="settings_voice_commands">Enable spoken voice commands (undo, delete, newline, send)</string>
+    <string name="settings_para_model">Use paragraph model (tinypar) when installed</string>
+    <string name="settings_low_cpu">Battery-saver (low CPU) inference mode</string>
+    <string name="settings_button_scale">Keyboard button size</string>
+    <string name="scale_normal">Standard</string>
+    <string name="scale_large">Large</string>
+    <string name="scale_xl">Extra Large</string>
+    <string name="settings_dict_title">Custom Word Replacements (active language)</string>
+    <string name="settings_dict_hint">One per line, e.g.\noff vox = OffVox\nyaash school = YAASH</string>
+    <string name="settings_save_dict">Save Replacements</string>
+    <string name="dict_saved">Saved %1$d replacement rule(s)</string>
+</resources>

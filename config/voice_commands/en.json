@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "language": "en",
+  "displayName": "English",
+  "commands": {
+    "undo": [
+      "undo",
+      "undo that",
+      "undo last",
+      "scratch that"
+    ],
+    "delete": [
+      "delete",
+      "delete that",
+      "backspace",
+      "delete word",
+      "clear last word"
+    ],
+    "newline": [
+      "new line",
+      "newline",
+      "next line",
+      "line break",
+      "enter"
+    ],
+    "send": [
+      "send",
+      "send message",
+      "submit"
+    ],
+    "clear_all": [
+      "clear all",
+      "delete all"
+    ]
+  }
+}

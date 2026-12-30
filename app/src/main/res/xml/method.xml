@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.yaash.offvox.ui.SettingsActivity"
+    android:supportsSwitchingToNextInputMethod="true"
+    android:isDefault="false">
+    <subtype
+        android:label="@string/subtype_en"
+        android:imeSubtypeLocale="en_US"
+        android:imeSubtypeMode="voice"
+        android:isAsciiCapable="true" />
+    <subtype
+        android:label="@string/subtype_hi"
+        android:imeSubtypeLocale="hi_IN"
+        android:imeSubtypeMode="voice" />
+    <subtype
+        android:label="@string/subtype_ta"
+        android:imeSubtypeLocale="ta_IN"
+        android:imeSubtypeMode="voice" />
+</input-method>

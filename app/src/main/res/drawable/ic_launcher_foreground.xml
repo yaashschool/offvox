@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Keyboard deck (centered in adaptive safe zone x:28..80, y:56..77) -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M32,57h44a4,4 0 0,1 4,4v13a4,4 0 0,1 -4,4H32a4,4 0 0,1 -4,-4V61a4,4 0 0,1 4,-4z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#E2E8F0" />
+
+    <!-- Top keycap row -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M33,61h5v4h-5z M40,61h5v4h-5z M47,61h5v4h-5z M56,61h5v4h-5z M63,61h5v4h-5z M70,61h5v4h-5z" />
+    <!-- Bottom keycap row + emerald spacebar -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M33,68h6v4.5h-6z M69,68h6v4.5h-6z" />
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M42,68h24a1.5,1.5 0 0,1 1.5,1.5v1.5a1.5,1.5 0 0,1 -1.5,1.5H42a1.5,1.5 0 0,1 -1.5,-1.5v-1.5a1.5,1.5 0 0,1 1.5,-1.5z" />
+
+    <!-- Sound waves flanking the microphone -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,34v8 M74,34v8"
+        android:strokeWidth="3.2"
+        android:strokeColor="#93C5FD"
+        android:strokeLineCap="round" />
+
+    <!-- Microphone capsule (gold) -->
+    <path
+        android:fillColor="#FACC15"
+        android:pathData="M54,24c4.42,0 8,3.58 8,8v9c0,4.42 -3.58,8 -8,8s-8,-3.58 -8,-8v-9c0,-4.42 3.58,-8 8,-8z" />
+
+    <!-- Microphone cradle & short stem meeting keyboard -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M41.5,40c0,6.9 5.6,12.5 12.5,12.5s12.5,-5.6 12.5,-12.5"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,52.5v4.5"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+</vector>

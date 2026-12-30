@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "language": "hi",
+  "replacements": {
+    "ऑफ वॉक्स": "OffVox",
+    "टाइनी एएसआर": "TinyASR",
+    "पूर्ण विराम": "।",
+    "प्रश्न चिह्न": "?"
+  }
+}

@@ -1,0 +1,42 @@
+# Gradle
+.gradle/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+captures/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Keystores & signing secrets (NEVER commit)
+*.jks
+*.keystore
+keystore.properties
+
+# Rust / Cargo build outputs
+native/tinyasr/target/
+native/jni/libs/
+**/*.a
+**/*.so
+
+# Local model packs (downloaded or imported at runtime)
+*.tzf
+*.tzf.gz
+*.onnx
+*.onnx.gz
+*.tpar
+*.tpar.gz
+*.bin.gz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+
+keystore/
+
