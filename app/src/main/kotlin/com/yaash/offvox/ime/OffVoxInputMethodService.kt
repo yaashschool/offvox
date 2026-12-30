@@ -70,6 +70,9 @@ class OffVoxInputMethodService : InputMethodService() {
     private var dictionaryReplacer = DictionaryReplacer(emptyMap())
     private var currentSessionCommittedChars = 0
 
+    // Bumped whenever Android moves us to another text box, so late speech results are dropped
+    private var inputGeneration = 0
+
     // Bound views
     private var rootView: View? = null
     private var statusText: TextView? = null
@@ -221,6 +224,27 @@ class OffVoxInputMethodService : InputMethodService() {
         refreshLanguageUI()
         updateIdleStatus()
         return view
+    }
+
+    override fun onStartInput(attribute: EditorInfo?, restarting: Boolean) {
+        super.onStartInput(attribute, restarting)
+        // Also on restarts: web views reuse one Android view for many different text boxes
+        forgetPreviousInput()
+    }
+
+    override fun onFinishInput() {
+        super.onFinishInput()
+        forgetPreviousInput()
+    }
+
+    /** Text dictated or deleted in one box must never reach the next one. */
+    private fun forgetPreviousInput() {
+        inputGeneration++
+        undoStack.clear()
+        currentSessionCommittedChars = 0
+        if (isListening.get()) {
+            stopListening(commitPending = false)
+        }
     }
 
     override fun onStartInputView(info: EditorInfo?, restarting: Boolean) {
@@ -415,6 +439,7 @@ class OffVoxInputMethodService : InputMethodService() {
     }
 
     private fun startAudioCapture() {
+        val generation = inputGeneration
         val recorder = AudioRecorder(
             onAudioChunk = { samples, count, rms ->
                 mainHandler.post {
@@ -427,7 +452,9 @@ class OffVoxInputMethodService : InputMethodService() {
                     if (!isListening.get()) return@execute
                     val events = engine.pushAudio(samples, count)
                     if (events.isNotEmpty()) {
-                        mainHandler.post { handleSpeechEvents(events) }
+                        mainHandler.post {
+                            if (generation == inputGeneration) handleSpeechEvents(events)
+                        }
                     }
                 }
             },
@@ -458,6 +485,7 @@ class OffVoxInputMethodService : InputMethodService() {
             setStatus(getString(R.string.status_processing))
             setMicContent("Finalizing…", "Punctuating transcript", R.drawable.ic_mic, false)
             styleMicButton(listening = false)
+            val generation = inputGeneration
             engineExecutor.execute {
                 val finalEvents = try {
                     engine.finishSession()
@@ -465,8 +493,10 @@ class OffVoxInputMethodService : InputMethodService() {
                     emptyList()
                 }
                 mainHandler.post {
-                    handleSpeechEvents(finalEvents)
-                    currentInputConnection?.finishComposingText()
+                    if (generation == inputGeneration) {
+                        handleSpeechEvents(finalEvents)
+                        currentInputConnection?.finishComposingText()
+                    }
                     setPartialPreview("")
                     isFinishing.set(false)
                     updateIdleStatus()
