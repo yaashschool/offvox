@@ -3,6 +3,7 @@
   "language": "hi",
   "replacements": {
     "ऑफ वॉक्स": "OffVox",
+    "offworks": "OffVox",
     "टाइनी एएसआर": "TinyASR",
     "पूर्ण विराम": "।",
     "प्रश्न चिह्न": "?"
