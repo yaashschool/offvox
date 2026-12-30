@@ -1,6 +1,6 @@
 # Supported Languages & Model Packs
 
-OffVox uses quantized INT4 Zipformer packs from [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR). Each pack is **~31–38 MiB** compressed (`.tzf.gz`) and decompressed automatically into app-private storage (`filesDir/models/`) for fast disk-streamed loading via `tinyasr_load_file()`.
+OffVox uses quantized INT4 Zipformer packs from [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), mirrored in [our GitHub release](https://github.com/yaashschool/offvox/releases/tag/models-v1). The app downloads only from that mirror, so never replace or delete its files: publish a new tag instead. Each pack is **~31–38 MiB** compressed (`.tzf.gz`) and decompressed automatically into app-private storage (`filesDir/models/`) for fast disk-streamed loading via `tinyasr_load_file()`.
 
 ## Launch Packs
 

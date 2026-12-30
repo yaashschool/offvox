@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "source": "https://huggingface.co/TelegramMessenger/TinyASR",
+  "source": "https://github.com/yaashschool/offvox/releases/tag/models-v1",
   "shared": {
     "vad": {
       "id": "silero_vad",
       "fileName": "silero_vad.onnx.gz",
       "installedName": "silero_vad.onnx",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/silero_vad.onnx.gz",
+      "url": "https://github.com/yaashschool/offvox/releases/download/models-v1/silero_vad.onnx.gz",
       "compressedSizeBytes": 1936861,
       "sha256Compressed": "4f4fd094f7d05a852d037c5c190c91fd2c0b87047f4f788da63ad7322e7fbc13",
       "required": true
@@ -15,7 +15,7 @@
       "id": "tinypar",
       "fileName": "tinypar.tpar.gz",
       "installedName": "tinypar.tpar",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/tinypar.tpar.gz",
+      "url": "https://github.com/yaashschool/offvox/releases/download/models-v1/tinypar.tpar.gz",
       "compressedSizeBytes": 714826,
       "sha256Compressed": "cc84c450dd4e4fd84932e09f1e4154cced22ce2026a2e949d26ceeca072a4d50",
       "required": false
@@ -24,7 +24,7 @@
       "id": "tinylid",
       "fileName": "tinylid.bin.gz",
       "installedName": "tinylid.bin",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/tinylid.bin.gz",
+      "url": "https://github.com/yaashschool/offvox/releases/download/models-v1/tinylid.bin.gz",
       "compressedSizeBytes": 3877996,
       "sha256Compressed": "40237963d6012b31ac8a62a3efe887f0a1a1a07ed6dd99bf0b3e48b739029876",
       "required": false
@@ -40,7 +40,7 @@
       "featured": true,
       "fileName": "en-es-it-pt.tzf.gz",
       "installedName": "en-es-it-pt.tzf",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/en-es-it-pt.tzf.gz",
+      "url": "https://github.com/yaashschool/offvox/releases/download/models-v1/en-es-it-pt.tzf.gz",
       "compressedSizeBytes": 32201841,
       "sha256Compressed": "7f2dcfcf16abd076769291aff538afa48ae08697c1ec69b90c7b9896f28b2e20"
     },
@@ -53,7 +53,7 @@
       "featured": true,
       "fileName": "hi-mr-ur.tzf.gz",
       "installedName": "hi-mr-ur.tzf",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/hi-mr-ur.tzf.gz",
+      "url": "https://github.com/yaashschool/offvox/releases/download/models-v1/hi-mr-ur.tzf.gz",
       "compressedSizeBytes": 31845582,
       "sha256Compressed": "e3e961db0dfb0fc7508b70015280a1e7aae97d5a458840ca08b7d475e59a94ed"
     },
@@ -66,7 +66,7 @@
       "featured": true,
       "fileName": "ta-te-kn-ml.tzf.gz",
       "installedName": "ta-te-kn-ml.tzf",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/ta-te-kn-ml.tzf.gz",
+      "url": "https://github.com/yaashschool/offvox/releases/download/models-v1/ta-te-kn-ml.tzf.gz",
       "compressedSizeBytes": 38749394,
       "sha256Compressed": "650a602c38c3472f0edc7aed79419fa059dc1b8887dc2e49e2333503add04853"
     },
@@ -79,7 +79,7 @@
       "featured": false,
       "fileName": "gu-bn-pa-si-or-as.tzf.gz",
       "installedName": "gu-bn-pa-si-or-as.tzf",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/gu-bn-pa-si-or-as.tzf.gz",
+      "url": "https://github.com/yaashschool/offvox/releases/download/models-v1/gu-bn-pa-si-or-as.tzf.gz",
       "compressedSizeBytes": 38290793,
       "sha256Compressed": "5199fb8981ed019731d7baa1b078043607814b9c10ee76f0ef741a4583d9c83d"
     },
@@ -92,7 +92,7 @@
       "featured": false,
       "fileName": "en-ru-uk.tzf.gz",
       "installedName": "en-ru-uk.tzf",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/en-ru-uk.tzf.gz",
+      "url": "https://github.com/yaashschool/offvox/releases/download/models-v1/en-ru-uk.tzf.gz",
       "compressedSizeBytes": 33400935,
       "sha256Compressed": "5215d4e6c90b9c119f1267862d83833ba5b6ea9c28c5df4ebefe4265e26f2f53"
     }

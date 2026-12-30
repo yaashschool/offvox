@@ -3,7 +3,7 @@
 
     <!-- On-device speech recognition only; audio is never stored or transmitted -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
-    <!-- Optional user-initiated language pack downloads from Hugging Face -->
+    <!-- Optional user-initiated language pack downloads from OffVox's GitHub release -->
     <uses-permission android:name="android.permission.INTERNET" />
     <!-- Optional haptic feedback for accessibility -->
     <uses-permission android:name="android.permission.VIBRATE" />

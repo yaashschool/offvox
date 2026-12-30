@@ -14,7 +14,7 @@ OffVox is a 100% offline, open-source voice-typing keyboard for Android.
 - OffVox does **not** collect, transmit, or store your typed or dictated text, except for a temporary in-memory undo stack used while the keyboard is active.
 
 ## 3. Internet Access
-- OffVox requests `android.permission.INTERNET` **strictly** so you can optionally download TinyASR speech model packs from Hugging Face (`https://huggingface.co/TelegramMessenger/TinyASR`).
+- OffVox requests `android.permission.INTERNET` **strictly** so you can optionally download TinyASR speech model packs from OffVox's own GitHub release (`https://github.com/yaashschool/offvox/releases/tag/models-v1`).
 - Each download is verified with a pinned SHA-256 checksum.
 - No audio, text, identifiers, diagnostics, or analytics are ever sent during or after setup.
 
